@@ -1,0 +1,33 @@
+name: VanilaCore
+version: 1.0.0
+main: com.vanilacore.VanilaCore
+api-version: "1.21"
+authors:
+  - DeepSeek
+  - ChatGPT
+  - Kenzie
+  - DrNezza
+description: Quest, Login Security, Broadcast, Anti-Cheat, Anti-Spam, Auto Announcement, Guide
+
+commands:
+  quest:
+    description: Buka GUI quest harian dan mingguan
+    usage: /quest
+  register:
+    description: Daftar akun
+    usage: /register <password> <password>
+  login:
+    description: Login akun
+    usage: /login <password>
+  bc:
+    description: Broadcast pesan ke seluruh server
+    permission: vanilacore.admin
+    usage: /bc <pesan>
+  guide:
+    description: Buka GUI panduan server
+    usage: /guide
+
+permissions:
+  vanilacore.admin:
+    description: Admin permission
+    default: op
