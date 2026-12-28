@@ -1,0 +1,80 @@
+quests:
+  daily:
+    - id: "miner"
+      name: "Miner"
+      type: "BREAK_BLOCK"
+      target: 100
+      reward-points: 50
+      reward-item: "IRON_INGOT"
+      reward-amount: 5
+    - id: "lumberjack"
+      name: "Lumberjack"
+      type: "BREAK_LOG"
+      target: 50
+      reward-points: 40
+      reward-item: "OAK_PLANKS"
+      reward-amount: 8
+    - id: "hunter"
+      name: "Hunter"
+      type: "KILL_MOB"
+      target: 20
+      reward-points: 50
+      reward-item: "GOLD_INGOT"
+      reward-amount: 3
+    - id: "builder"
+      name: "Builder"
+      type: "PLACE_BLOCK"
+      target: 50
+      reward-points: 30
+      reward-item: "COBBLESTONE"
+      reward-amount: 16
+    - id: "crafter"
+      name: "Crafter"
+      type: "CRAFT_ITEM"
+      target: 10
+      reward-points: 30
+      reward-item: "IRON_PICKAXE"
+      reward-amount: 2
+    - id: "explorer"
+      name: "Explorer"
+      type: "WALK"
+      target: 500
+      reward-points: 25
+      reward-item: "BREAD"
+      reward-amount: 4
+    - id: "survivor"
+      name: "Survivor"
+      type: "PLAYTIME"
+      target: 30
+      reward-points: 60
+      reward-item: "DIAMOND"
+      reward-amount: 1
+    - id: "farmer"
+      name: "Farmer"
+      type: "HARVEST"
+      target: 30
+      reward-points: 30
+      reward-item: "WHEAT"
+      reward-amount: 16
+
+announcement:
+  enabled: true
+  interval_minutes: 10
+  messages:
+    - "§6§l[INFO] §fJoin Discord server kami: §ediscord.gg/vanilasmp"
+    - "§6§l[INFO] §fBingung mulai main? Ketik §e/guide §fbua lihat panduan!"
+    - "§6§l[INFO] §fGunakan §e/quest §funtuk lihat misi harianmu!"
+    - "§6§l[INFO] §fTerus semangat bangun base impianmu, jangan menyerah! 💪"
+    - "§6§l[INFO] §fServer ini Vanila murni, nikmati prosesnya!"
+
+login:
+  timeout_seconds: 60
+  min_password_length: 6
+
+chat:
+  cooldown_seconds: 2
+
+anticheat:
+  enabled: true
+  max-speed: 0.8
+  max-fly-seconds: 5
