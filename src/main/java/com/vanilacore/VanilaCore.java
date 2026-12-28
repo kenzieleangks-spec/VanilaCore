@@ -26,7 +26,7 @@ public class VanilaCore extends JavaPlugin {
         getServer().getPluginManager().registerEvents(new QuestListener(this), this);
         getServer().getPluginManager().registerEvents(new QuestGuiListener(this), this);
         getServer().getPluginManager().registerEvents(new AntiSpamListener(this), this);
-        getServer().getPluginManager().registerEvents(new GuiProtectionListener(this), this);
+        getServer().getPluginManager().registerEvents(new GuiProtectionListener(), this);
         getServer().getPluginManager().registerEvents(new AntiCheatListener(this), this);
 
         // Auto Announcement tiap 5 menit
